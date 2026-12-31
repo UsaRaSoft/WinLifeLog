@@ -1,0 +1,29 @@
+WinLifeLog License (Binary Distribution)
+
+Copyright (c) 2026 UsaRa. All rights reserved.
+
+This license applies to the compiled binaries of WinLifeLog ("the Software") distributed by UsaRa. It does not apply to third-party components (see THIRD_PARTY_NOTICES.txt).
+
+1. Permissions
+You may, free of charge:
+  (1) Use the Software for any purpose, including commercial purposes.
+  (2) Install the Software on any number of computers.
+  (3) Redistribute unmodified copies of the Software's installer, provided that this license and THIRD_PARTY_NOTICES.txt are included.
+
+2. Conditions
+  (1) You may not redistribute modified copies of the Software under the name "WinLifeLog".
+  (2) You may not misrepresent the origin of the Software.
+
+3. No Warranty
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+
+4. Limitation of Liability
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+5. Third-Party Components
+The Software includes third-party components, each governed by its own license. See THIRD_PARTY_NOTICES.txt. Nothing in this license restricts any right that those licenses grant to you or require to be granted to you.
+
+6. Governing Law
+This license is governed by the laws of Japan.
+
+A Japanese translation is provided for reference only. In case of any discrepancy, this English version prevails.
